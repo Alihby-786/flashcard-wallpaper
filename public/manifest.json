@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "flashcard_wallpaper",
+  "name": "Flashcard Wallpaper",
+  "author": "Alihby-786",
+  "repoUrl": "https://github.com/Alihby-786/flashcard-wallpaper",
+  "version": {
+    "major": 0,
+    "minor": 0,
+    "patch": 1
+  },
+  "theme": [],
+  "enableOnMobile": false,
+  "description": "Show your own wallpaper while practising flashcards, with adjustable opacity.",
+  "requestNative": false,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "Read"
+    }
+  ]
+}
